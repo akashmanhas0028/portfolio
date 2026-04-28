@@ -74,6 +74,3 @@ export const useScrollNavbar = () => {
 
     return isScrolled
 }
-
-return isScrolled
-            }

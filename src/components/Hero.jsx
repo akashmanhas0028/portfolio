@@ -27,7 +27,6 @@ export const Hero = () => {
           <span className="block bg-gradient-to-r from-text via-accent to-text bg-clip-text text-transparent animate-pulse">
             Akash
           </span>
-          <br />
           <em className="font-serif italic font-normal text-accent not-italic drop-shadow-lg">
             Manhas
           </em>

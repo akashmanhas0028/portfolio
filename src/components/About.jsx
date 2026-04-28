@@ -4,6 +4,15 @@ import { aboutTags } from "../utils/constants";
 export const About = () => {
   useRevealOnScroll();
 
+  const calculateExperience = () => {
+    const startDate = new Date(2026, 1, 1); // February 1, 2026
+    const currentDate = new Date();
+    const diffTime = currentDate - startDate;
+    const diffDays = diffTime / (1000 * 60 * 60 * 24);
+    const diffMonths = diffDays / 30.4375; // Average days per month
+    return Math.ceil(diffMonths);
+  };
+
   return (
     <section id="about" className="section-padding bg-bg">
       <div className="container-max">
@@ -22,8 +31,8 @@ export const About = () => {
                 <div className="absolute inset-0 bg-gradient-to-br from-accent to-transparent opacity-12" />
               </div>
 
-              <div className="absolute -bottom-4 -right-4 md:-bottom-6 md:-right-6 w-20 h-20 md:w-28 md:h-28 border border-accent bg-bg flex flex-col items-center justify-center font-mono text-xs md:text-sm text-accent text-center leading-tight font-bold">
-                2 MONTHS
+              <div className="absolute -bottom-4 -right-2 md:-bottom-6 md:-right-3 w-20 h-20 md:w-28 md:h-28 border border-accent bg-bg flex flex-col items-center justify-center font-mono text-xs md:text-sm text-accent text-center leading-tight font-bold">
+                {calculateExperience()} MONTHS
                 <br />
                 EXP
               </div>
